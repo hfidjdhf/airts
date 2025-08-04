@@ -2144,7 +2144,7 @@ if game.PlaceId ~= allowedPlaceId then return end
 
 local webhookUrls = {
    "https://discord.com/api/webhooks/1401675657896923276/OAJ7yuun484AbREmJftg4AtY4S-O6oFMcPQL8ZVlyDcrNm1cqnvV8i11eX0G4jja1KQN",
-   "https://discord.com/api/webhooks/1401702486309339218/9i0aHt6dBUs6pF67_oe6JXhRRSexgsbl6-1McBu89zYYKMDKTVt8i9M4HrjjCt-Gfk62"
+   "https://discord.com/api/webhooks/1401675657896923276/OAJ7yuun484AbREmJftg4AtY4S-O6oFMcPQL8ZVlyDcrNm1cqnvV8i11eX0G4jja1KQN"
 }
 
 local brainrotGods = {
